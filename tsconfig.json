@@ -8,6 +8,7 @@
     "strict": true,
     "skipLibCheck": true,
     "noEmit": true,
+    "allowImportingTsExtensions": true,
     "types": [
       "vite/client",
       "node"
@@ -16,6 +17,10 @@
   "include": [
     "docs/.vitepress/**/*.ts",
     "docs/.vitepress/**/*.vue",
-    "scripts/**/*.ts"
+    "docs-v2/.vitepress/**/*.ts",
+    "docs-v2/.vitepress/**/*.vue",
+    "scripts/**/*.ts",
+    "shots/**/*.ts",
+    "tools/**/*.ts"
   ]
 }

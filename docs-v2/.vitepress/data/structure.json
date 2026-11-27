@@ -1,0 +1,548 @@
+{
+  "$comment": "SOURCE DE VÉRITÉ de la structure de la doc V2 : sections, ordre des pages, langues. Le titre d'une page vit dans son frontmatter ; `sources` et `v1` ne sont jamais rendus, ils disent où lire pour écrire la page. `v1` sert aussi au sélecteur de version, et `v1` + `v1Also` aux redirections des anciennes adresses V1 (tools/build-site.ts).",
+  "product": {
+    "id": "lsde",
+    "name": "LS-Dialog Editor",
+    "shortName": "LSDE",
+    "version": "2",
+    "logo": "/brand/lsde-64x64.webp",
+    "siteUrl": "https://docs.lepasoft.com",
+    "links": {
+      "website": "https://lepasoft.com/{lang}",
+      "download": "https://lepasoft.com/{lang}/software/ls-dialog-editor#download",
+      "discord": "https://discord.gg/RjngzA3FaG",
+      "github": "https://github.com/jonlepage",
+      "engine": "https://jonlepage.github.io/LS-Dialog-Editor-Engine/",
+      "demo": "https://jonlepage.github.io/LSDEDE-DEMO-TS/",
+      "product": "https://lepasoft.com/{lang}/software/ls-dialog-editor"
+    }
+  },
+  "defaultLang": "fr",
+  "langs": [
+    {
+      "code": "fr",
+      "label": "Français",
+      "dir": "ltr"
+    },
+    {
+      "code": "en",
+      "label": "English",
+      "dir": "ltr"
+    },
+    {
+      "code": "es",
+      "label": "Español",
+      "dir": "ltr"
+    },
+    {
+      "code": "pl",
+      "label": "Polski",
+      "dir": "ltr"
+    },
+    {
+      "code": "zh",
+      "label": "中文",
+      "dir": "ltr"
+    },
+    {
+      "code": "ja",
+      "label": "日本語",
+      "dir": "ltr"
+    },
+    {
+      "code": "ko",
+      "label": "한국어",
+      "dir": "ltr"
+    },
+    {
+      "code": "ru",
+      "label": "Русский",
+      "dir": "ltr"
+    },
+    {
+      "code": "hi",
+      "label": "हिन्दी",
+      "dir": "ltr"
+    },
+    {
+      "code": "ar",
+      "label": "العربية",
+      "dir": "rtl"
+    }
+  ],
+  "sections": [
+    {
+      "id": "getting-started",
+      "icon": "rocket",
+      "labels": {
+        "fr": "Démarrer",
+        "en": "Getting started",
+        "es": "Primeros pasos",
+        "pl": "Pierwsze kroki",
+        "zh": "入门",
+        "ja": "はじめに",
+        "ko": "시작하기",
+        "ru": "Начало работы",
+        "hi": "शुरुआत",
+        "ar": "البدء"
+      },
+      "pages": [
+        {
+          "slug": "introduction",
+          "sources": [
+            "docs/VISION.md"
+          ],
+          "v1": "getting-started/introduction",
+          "v1Also": [
+            "resources/features-sheet"
+          ]
+        },
+        {
+          "slug": "installation",
+          "sources": [
+            "docs/design/updates.md"
+          ],
+          "v1": "getting-started/installation"
+        },
+        {
+          "slug": "license",
+          "sources": [
+            "docs/design/licensing.md"
+          ]
+        },
+        {
+          "slug": "first-project",
+          "sources": [
+            "docs/design/project-file.md",
+            "docs/design/keys-tree.md",
+            "docs/design/localization.md"
+          ],
+          "v1": "getting-started/first-steps"
+        },
+        {
+          "slug": "welcome-screen",
+          "sources": [
+            "docs/design/project-file.md",
+            "docs/design/demo-projects.md"
+          ],
+          "v1": "interface/welcome-screen"
+        },
+        {
+          "slug": "workspace",
+          "sources": [
+            "docs/design/detached-views.md",
+            "docs/design/app-menus.md",
+            "docs/design/system-menu.md"
+          ],
+          "v1": "interface/main-screen"
+        },
+        {
+          "slug": "project-file",
+          "sources": [
+            "docs/design/project-file.md",
+            "docs/design/project-session.md"
+          ]
+        },
+        {
+          "slug": "v1-projects",
+          "sources": [
+            "docs/design/legacy-import.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "icon": "pen",
+      "labels": {
+        "fr": "Écrire",
+        "en": "Writing",
+        "es": "Escribir",
+        "pl": "Pisanie",
+        "zh": "写作",
+        "ja": "執筆",
+        "ko": "작성",
+        "ru": "Тексты",
+        "hi": "लेखन",
+        "ar": "الكتابة"
+      },
+      "pages": [
+        {
+          "slug": "keys-tree",
+          "sources": [
+            "docs/design/keys-tree.md"
+          ],
+          "v1": "interface/tree-view"
+        },
+        {
+          "slug": "key-naming",
+          "sources": [
+            "docs/design/key-rules.md"
+          ]
+        },
+        {
+          "slug": "dialog-editor",
+          "sources": [
+            "docs/design/dialog-editor.md"
+          ],
+          "v1": "interface/dialog-editor",
+          "v1Also": [
+            "features/rendering"
+          ]
+        },
+        {
+          "slug": "suggestions",
+          "sources": [
+            "docs/design/suggestions.md"
+          ]
+        },
+        {
+          "slug": "properties",
+          "sources": [
+            "docs/design/properties.md"
+          ],
+          "v1": "interface/metadata"
+        },
+        {
+          "slug": "variables",
+          "sources": [
+            "docs/design/variables.md"
+          ]
+        },
+        {
+          "slug": "contexts",
+          "sources": [
+            "docs/design/contexts.md"
+          ]
+        },
+        {
+          "slug": "notes",
+          "sources": [
+            "docs/design/notes.md"
+          ]
+        },
+        {
+          "slug": "key-summary",
+          "sources": [
+            "docs/design/key-summary.md"
+          ]
+        },
+        {
+          "slug": "search-replace",
+          "sources": [
+            "docs/design/search-and-replace.md"
+          ]
+        },
+        {
+          "slug": "text-history",
+          "sources": [
+            "docs/design/text-history.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scenes",
+      "icon": "blueprint",
+      "labels": {
+        "fr": "Scènes",
+        "en": "Scenes",
+        "es": "Escenas",
+        "pl": "Sceny",
+        "zh": "场景",
+        "ja": "シーン",
+        "ko": "장면",
+        "ru": "Сцены",
+        "hi": "दृश्य",
+        "ar": "المشاهد"
+      },
+      "pages": [
+        {
+          "slug": "blueprints",
+          "sources": [
+            "docs/design/blueprints.md"
+          ],
+          "v1": "interface/blueprint"
+        },
+        {
+          "slug": "blueprint-reader",
+          "sources": [
+            "docs/design/blueprint-reader.md"
+          ]
+        },
+        {
+          "slug": "sequence-generation",
+          "sources": [
+            "docs/design/sequence-generation.md"
+          ]
+        },
+        {
+          "slug": "graph-export",
+          "sources": [
+            "docs/design/blueprints.md",
+            "docs/design/project-settings.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "icon": "translation",
+      "labels": {
+        "fr": "Traduire",
+        "en": "Translation",
+        "es": "Traducir",
+        "pl": "Tłumaczenie",
+        "zh": "翻译",
+        "ja": "翻訳",
+        "ko": "번역",
+        "ru": "Перевод",
+        "hi": "अनुवाद",
+        "ar": "الترجمة"
+      },
+      "pages": [
+        {
+          "slug": "localization",
+          "sources": [
+            "docs/design/localization.md"
+          ],
+          "v1": "interface/localization-manager",
+          "v1Also": [
+            "features/import-export"
+          ]
+        },
+        {
+          "slug": "translate-with-llm",
+          "sources": [
+            "docs/design/llm-tasks.md"
+          ],
+          "v1": "features/translation"
+        },
+        {
+          "slug": "pending-changes",
+          "sources": [
+            "docs/design/task-status.md"
+          ]
+        },
+        {
+          "slug": "translation-status",
+          "sources": [
+            "docs/design/translation-status.md"
+          ]
+        },
+        {
+          "slug": "cross-language-checks",
+          "sources": [
+            "docs/design/cross-language-checks.md"
+          ]
+        },
+        {
+          "slug": "code-scan",
+          "sources": [
+            "docs/design/code-scan.md"
+          ],
+          "v1": "features/scanning",
+          "v1Also": [
+            "interface/code-view"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "icon": "voice",
+      "labels": {
+        "fr": "Voix",
+        "en": "Voice",
+        "es": "Voz",
+        "pl": "Głos",
+        "zh": "语音",
+        "ja": "音声",
+        "ko": "음성",
+        "ru": "Озвучка",
+        "hi": "आवाज़",
+        "ar": "الصوت"
+      },
+      "pages": [
+        {
+          "slug": "voices",
+          "sources": [
+            "docs/design/voices.md"
+          ],
+          "v1": "interface/voice-manager",
+          "v1Also": [
+            "features/voice"
+          ]
+        },
+        {
+          "slug": "lipsync",
+          "sources": [
+            "docs/design/lipsync.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "agents",
+      "labels": {
+        "fr": "LLM et agents",
+        "en": "LLMs and agents",
+        "es": "LLM y agentes",
+        "pl": "LLM i agenci",
+        "zh": "LLM 与智能体",
+        "ja": "LLM とエージェント",
+        "ko": "LLM 및 에이전트",
+        "ru": "LLM и агенты",
+        "hi": "LLM और एजेंट",
+        "ar": "نماذج LLM والوكلاء"
+      },
+      "pages": [
+        {
+          "slug": "llm-providers",
+          "sources": [
+            "docs/design/llm-providers.md"
+          ],
+          "v1": "features/llm"
+        },
+        {
+          "slug": "llm-tasks",
+          "sources": [
+            "docs/design/llm-tasks.md"
+          ],
+          "v1Also": [
+            "interface/fine-tuning"
+          ]
+        },
+        {
+          "slug": "assistant",
+          "sources": [
+            "docs/design/assistant.md"
+          ]
+        },
+        {
+          "slug": "mcp",
+          "sources": [
+            "docs/design/mcp.md"
+          ],
+          "v1": "resources/mcp-bridge"
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "icon": "settings",
+      "labels": {
+        "fr": "Réglages",
+        "en": "Settings",
+        "es": "Ajustes",
+        "pl": "Ustawienia",
+        "zh": "设置",
+        "ja": "設定",
+        "ko": "설정",
+        "ru": "Настройки",
+        "hi": "सेटिंग्स",
+        "ar": "الإعدادات"
+      },
+      "pages": [
+        {
+          "slug": "project-settings",
+          "sources": [
+            "docs/design/project-settings.md"
+          ],
+          "v1": "interface/project-settings"
+        },
+        {
+          "slug": "app-settings",
+          "sources": [
+            "docs/design/app-settings.md"
+          ],
+          "v1": "interface/global-settings"
+        },
+        {
+          "slug": "event-log",
+          "sources": [
+            "docs/design/event-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integration",
+      "icon": "runtime",
+      "labels": {
+        "fr": "Intégration",
+        "en": "Integration",
+        "es": "Integración",
+        "pl": "Integracja",
+        "zh": "集成",
+        "ja": "連携",
+        "ko": "통합",
+        "ru": "Интеграция",
+        "hi": "इंटीग्रेशन",
+        "ar": "التكامل"
+      },
+      "pages": [
+        {
+          "slug": "deep-links",
+          "sources": [
+            "docs/design/deep-links-CLI.md"
+          ],
+          "v1": "resources/cli"
+        },
+        {
+          "slug": "runtime",
+          "v1": "engines/runtime"
+        },
+        {
+          "slug": "unity",
+          "v1": "engines/unity"
+        },
+        {
+          "slug": "godot",
+          "v1": "engines/godot"
+        },
+        {
+          "slug": "unreal",
+          "v1": "engines/unreal"
+        },
+        {
+          "slug": "rpg-maker",
+          "v1": "engines/rpg-maker"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "icon": "book",
+      "labels": {
+        "fr": "Ressources",
+        "en": "Resources",
+        "es": "Recursos",
+        "pl": "Zasoby",
+        "zh": "资源",
+        "ja": "リソース",
+        "ko": "리소스",
+        "ru": "Ресурсы",
+        "hi": "संसाधन",
+        "ar": "الموارد"
+      },
+      "pages": [
+        {
+          "slug": "shortcuts",
+          "sources": [
+            "docs/design/app-menus.md"
+          ]
+        },
+        {
+          "slug": "faq",
+          "v1": "resources/faq"
+        },
+        {
+          "slug": "good-practices",
+          "v1": "resources/good-practices"
+        }
+      ]
+    }
+  ]
+}

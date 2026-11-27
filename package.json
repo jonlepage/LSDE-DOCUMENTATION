@@ -4,16 +4,24 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vitepress dev docs",
-    "build": "vitepress build docs",
-    "preview": "vitepress preview docs",
+    "dev": "vitepress dev docs-v2",
+    "build": "vitepress build docs-v2",
+    "preview": "vitepress preview docs-v2",
+    "dev:v1": "vitepress dev docs",
+    "build:v1": "vitepress build docs",
+    "build:site": "node --experimental-strip-types --no-warnings tools/build-site.ts",
+    "preview:v1": "vitepress preview docs",
+    "shots": "node --experimental-strip-types --no-warnings shots/run.ts",
+    "icons": "node --experimental-strip-types --no-warnings shots/icons.ts",
     "import": "tsx scripts/import-from-i18n.ts",
     "home": "tsx scripts/gen-home.ts",
     "sync": "npm run import && npm run home",
-    "typecheck": "tsc --noEmit -p tsconfig.json"
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "review": "node --experimental-strip-types --no-warnings tools/review.ts"
   },
   "devDependencies": {
     "@types/node": "^26.4.1",
+    "postcss-rtlcss": "^6.0.0",
     "tsx": "^4.23.13",
     "typescript": "^7.0.2",
     "vitepress": "^1.6.4",

@@ -1,5 +1,7 @@
 node_modules/
 docs/.vitepress/dist/
 docs/.vitepress/cache/
+docs-v2/.vitepress/dist/
+docs-v2/.vitepress/cache/
 *.log
 CLAUDE.md

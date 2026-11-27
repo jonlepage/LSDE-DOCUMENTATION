@@ -1,0 +1,36 @@
+/**
+ * Les éléments de lecture communs à toutes les pages de la V2 : touches du clavier, paragraphe
+ * d'ouverture, tableaux. Les composants (DocShot, Steps…) portent leurs propres styles.
+ */
+
+/* ── Touches du clavier : <kbd>Ctrl</kbd>+<kbd>F</kbd> ───────────────────── */
+.vp-doc kbd {
+  display: inline-block;
+  min-width: 1.7em;
+  padding: 1px 6px;
+  border: 1px solid var(--vp-c-divider);
+  border-bottom-width: 2px;
+  background: var(--vp-c-bg-soft);
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.8em;
+  font-weight: 600;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--vp-c-text-1);
+  white-space: nowrap;
+}
+
+/* ── Le paragraphe sous le titre : ce que la page apprend, en une phrase ─── */
+.vp-doc h1 + p {
+  font-size: 1.08em;
+  line-height: 1.65;
+  color: var(--vp-c-text-2);
+}
+
+/* ── Tableaux : la première colonne nomme, elle ne se coupe pas ──────────── */
+.vp-doc table td:first-child {
+  white-space: nowrap;
+}
+.vp-doc table .lsde-icon {
+  margin-right: 6px;
+}

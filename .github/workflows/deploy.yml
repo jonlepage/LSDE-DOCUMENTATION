@@ -31,15 +31,16 @@ jobs:
 
       - run: npm ci
 
-      # Le site vit à la racine du domaine docs.lepasoft.com (voir
-      # docs/public/CNAME), donc `base` reste à sa valeur par défaut : /
-      - run: npm run build
+      # La V2 (docs-v2/) vit à la racine de docs.lepasoft.com (docs-v2/public/CNAME), la V1
+      # (docs/, sources intactes) sous /v1/, en archive non indexée. Les anciennes adresses V1
+      # redirigent vers la page V2 du même sujet. Le détail est dans tools/build-site.ts.
+      - run: npm run build:site
 
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs/.vitepress/dist
+          path: docs-v2/.vitepress/dist
 
   deploy:
     needs: build

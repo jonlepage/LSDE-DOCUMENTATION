@@ -3,13 +3,34 @@
 Documentation officielle de **LS-Dialog Editor**, générée avec [VitePress](https://vitepress.dev)
 et déployée sur GitHub Pages. 10 langues, contenu 100 % Markdown.
 
+## Deux sites dans ce dépôt
+
+| Dossier | Ce que c'est | Commandes |
+|---|---|---|
+| `docs-v2/` | La documentation de LSDE 2, en 10 langues, **à la racine du site** | `npm run dev` · `build` · `preview` |
+| `docs/` | La documentation de la V1, jamais modifiée, **en ligne sous `/v1/`** | `npm run dev:v1` · `build:v1` · `preview:v1` |
+
+Le déploiement lance `npm run build:site` (`tools/build-site.ts`) : la V2 à la racine, la V1 sous
+`/v1/` en archive non indexée, et les anciennes adresses V1 redirigées vers la page V2 du même sujet.
+
+Dans `docs-v2/`, le titre d'une page vit dans son frontmatter (`title`) et sert aussi à la barre
+latérale ; `structure.json` ne porte que l'ordre, le titre des sections et, pour chaque page, les
+documents de LSDE2 à lire pour l'écrire (`sources`) et la page V1 équivalente (`v1`). Il n'y a pas
+de `labels.json` ni d'import.
+
+Les captures de `docs-v2/` sont produites par `npm run shots -- <page>` (dossier `shots/`), sur une
+instance de LSDE lancée par l'atelier LSDE-Showcase ; les pictos par `npm run icons`. Le détail est
+dans CLAUDE.md, section « Les captures de la V2 ».
+
+Le reste de ce README décrit `docs/` (V1).
+
 ## Démarrage
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173
-npm run build      # docs/.vitepress/dist
-npm run preview    # prévisualise le build
+npm run dev:v1     # http://localhost:5173
+npm run build:v1   # docs/.vitepress/dist
+npm run preview:v1 # prévisualise le build
 ```
 
 ## Où vit quoi
